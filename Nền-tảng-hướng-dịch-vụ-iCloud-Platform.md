@@ -1,0 +1,13 @@
+Từ những năm 2006, công ty iNet Solutions hiểu rõ những nhu cầu và khó khăn cũng như thách thức phía trước mà các tổ chức sẽ đối mặt khi đưa các dịch vụ của mình lên nền tảng điện toán đám mây. Với những kết hợp chuẩn mở và các nền tảng công nghệ mới, iCloud được phát triển để giải quyết các nhu cầu cơ bản của phần mềm như một dịch vụ (SaaS).
+
+
+Mô hình "hướng dịch vụ" - kiến trúc điện toán đám mây cục bộ (private cloud computing) thay cho việc xây dựng hàng triệu ứng dụng rời rạc là chìa khóa mà các doanh nghiệp đang tích cực xem xét. Với nền tảng hướng dịch vụ, doanh nghiệp sẽ từng bước tiếp cận thực tế và liên thông khép kín dịch vụ trong một tổng thể phi cấu trúc (còn gọi là điện toán đám mây cục bộ hướng dịch vụ) nhằm đáp ứng những đòi hỏi mang tính thiết thực thay cho hướng dự báo phát triển ứng dụng.
+
+
+Thách thức cơ bản của hướng dịch vụ là cần tìm ra được giải pháp tổng thể đáp ứng sự phát triển mô hình dịch vụ theo chiều dọc và khả năng liên thông theo chiều ngang. Ở chiều dọc (ngành) thì cả hai bài toán xây dựng ứng dụng đều rất đơn giản để thành công, nhưng ở chiều ngang (liên thông dịch vụ) là một thách thức không đơn giản. Chính vì thế, giải pháp tổng thể luôn là cách mà các mô hình doanh nghiệp quan tâm đầu tư.
+
+iCloud Platform - một nền tảng phát triển ứng dụng hướng dịch vụ hỗ trợ môi trường phát triển linh hoạt. Từ những mô hình ứng dụng hiện tại, nền tảng iCloud Platform cho phép kết nối ứng dụng với các dịch vụ trên nền tảng iCloud mà không còn quan tâm chuyển đổi hệ thống. Nền tảng iCloud Platform được công ty iNet Solutions phát triển trên nền tảng chuẩn mở hướng dịch vụ, đáp ứng những nhu cầu trong kiến trúc tổng thể của giải pháp hướng dịch vụ phục vụ chiến lược "chuyển dịch số" thành công.
+
+Nền tảng iCloud Platform cho phép xây dựng các dịch vụ "đám mây" từ các ngôn ngữ truyền thống và khả năng tích hợp các ứng dụng hiện tại với các dịch vụ "đám mây" thông qua các chuẩn mở. Mở ra một khái niệm mới về phong cách "kết nối dịch vụ" mà từ đó cho phép người dùng có khả năng kết hợp những dịch vụ từ iCloud Platform do các nhà phát triển xây dựng vào các trang thông tin của mình hết sức đơn giản
+
+Nền tảng iCloud Platform cho phép triển khai tích hợp với nhiều hệ thống đơn giản đến phức tạp. Với vai trò đáp ứng rộng rãi các môi trường ứng dụng CNTT khác nhau, iCloud Platform hỗ trợ nhiều khả năng chia sẻ dịch vụ và liên kết các dịch vụ, liên thông...thông qua các hệ thống giao tiếp với nền tảng iCloud Platform. Với một mô hình tổng thể hướng dịch vụ, iCloud là môi trường lý tưởng để tích hợp các ứng dụng trong nền tảng "đám mây điện tóan cục bộ" giúp liên thông các hệ thống hiện tại và tương lai.
