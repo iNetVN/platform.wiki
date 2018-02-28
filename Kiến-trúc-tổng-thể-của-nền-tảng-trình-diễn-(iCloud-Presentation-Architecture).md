@@ -7,5 +7,8 @@ Các chuổi sự kiện trên có thể mô tả một cách tổng thể theo 
 
 ![Kiến trúc tổng thể của nền tảng trình diễn (iCloud Presentation Architecture)](https://github.com/iNetVN/platform/blob/master/images/render-architecture.png?raw=true)
 
+Và mỗi khi một nghiệp vụ (BO) được xử lý,  iCloud Platform sẽ bắt tay vào phân tích ngữ cảnh của yêu cầu để xem xét quyền hạn trao đổi thông tin, các dich vụ phụ thuộc (ràng buộc lẫn nhau của các nghiệp vụ)… Các xâu chuổi hành động này có thể được đáp ứng một cách "đồng bộ" hoặc "không đồng bộ" tuỳ theo mỗi mục đích và sau đó đưa các kết quả về dịch vụ sau cùng của nền tảng. Tại đây, các đối tượng dữ liệu một lần nữa được chuyển đổi về các định dạng khác nhau (như JSON, XML,…) nhằm phù hợp với yêu cầu của hệ thống.
+
+![Kiến trúc tổng thể của nền tảng trình diễn (iCloud Presentation Architecture)](https://github.com/iNetVN/platform/blob/master/images/render-architecture-1.png?raw=true)
 
 
