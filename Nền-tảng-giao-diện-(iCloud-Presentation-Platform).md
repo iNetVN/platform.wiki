@@ -22,6 +22,8 @@ iCloud Presentation Platform là một kiến trúc được thiết kế nhằm
         #widget("/widget/resource/register/footer")
     #end
 
+![Kiến trúc tổng thể về nền tảng giao diện trong iCloudPlatform](https://github.com/iNetVN/platform/blob/master/images/template-layout-1.png?raw=true)
+
 iCloud Presentation Framework hỗ trợ một ngôn ngữ đơn giản duy nhất cho phép người dùng thiết lập kết nối các dịch vụ mà không cần hiểu biết về ngôn ngữ lập trình. Để liên kết một hay nhiều dịch vụ nào đó trong "đám mây" vào phần trình diễn của mình, người dùng chỉ đơn giản "liên kết dịch vụ" để sử dụng chúng.
 
 Ngôn ngữ scripting của iCloud Presentation Platform được phát triển mở rộng trên ngôn ngữ Velocity (http://velocity.apache.org) - một nền tảng kỷ thuật scripting nổi tiếng của tổ chức apache phát triển. Với nền tảng này, người dùng sẽ không bị phụ thuộc vào bất kỳ ngôn ngữ nào (java, python...) để liên kết dịch vụ.
