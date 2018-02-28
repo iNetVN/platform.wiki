@@ -8,16 +8,16 @@ _Kiến trúc tổng thể về nền tảng giao diện trong iCloudPlatform_
 
 iCloud Presentation Platform là một kiến trúc được thiết kế nhằm tích hợp các dịch vụ hỗ trợ nền tảng điện toán đám mây. Với vai trò tích hợp dịch, iCloud Presentation Platform hỗ trợ môi trường làm việc linh hoạt , thông minh và tiết kiệm nguồn tài nguyên hệ thống đáng kể nhất. Đặc biệt iCloud Presentation Platform hỗ trợ một nền tảng tích hợp hiệu quả, từ đó cho phép người dung có khả năng thay tích hợp các dịch vụ trên nền tảng ứng dụng của mình và cho phép nhà phát triển phát triển các dịch vụ, triển khai chúng theo định hướng của mình.
 
-`#html()`
-   `#keyworks({"title":"Welcome to iCloud Platform"})`
-   `#meta({"viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"})`
-   `#widget("/widget/resource/register/header")`
-   `<div id="content">`
-      `<div class="clear cp-content">`
-    	`#widget("/widget/resource/en/welcome")`
-      `</div>`
-   `</div>`
-   `#widget("/widget/resource/register/footer")`
-`#end`
+    #html()
+        #keyworks({"title":"Welcome to iCloud Platform"})
+        #meta({"viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"})
+        #widget("/widget/resource/register/header")
+        <div id="content">
+            <div class="clear cp-content">
+                #widget("/widget/resource/en/welcome")
+            </div>
+        </div>
+        #widget("/widget/resource/register/footer")
+    #end
 
 Một ví dụ về thiết kế trang trên iCloud Platform 
